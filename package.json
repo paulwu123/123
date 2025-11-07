@@ -1,0 +1,29 @@
+{
+  "name": "mcfn.ts",
+  "version": "1.0.3",
+  "main": "dist/index.js",
+  "keywords": [
+    "minecraft",
+    "function",
+    "mcfunction",
+    "typescript",
+    "compiler",
+    "mcfn.ts",
+    "datapack"
+  ],
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "mcfn.ts": "^1.0.4"
+  },
+  "scripts": {
+    "build": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
